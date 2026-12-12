@@ -75,10 +75,10 @@ export const featured = [
     field: 'Monitoring',
     short: 'Nightshift',
     image: '/projects/nightshift.webp',
-    tagline: 'Watches a simulated nightly billing job and alerts the team when it hasn’t run.',
+    tagline: 'Watches a simulated nightly billing job and alerts when it hasn’t run, with [[Prometheus]], [[Grafana]] and [[Ansible]].',
     highlights: [
-      'A [[Prometheus]] alert fires when no run has succeeded for 3 minutes, whether the job stopped or keeps failing',
-      'Dashboard and alert rules kept in git, stack deployed and checked with [[Ansible]]',
+      'An alert fires when no run has succeeded for 3 minutes, whether the job stopped or keeps failing',
+      'Dashboard and alert rules kept in git; one playbook deploys the stack and checks every service',
     ],
     stack: ['Python', 'Prometheus', 'PromQL', 'Grafana', 'Docker Compose', 'Ansible'],
     links: [{ label: 'Repository', href: gh('nightshift') }],
