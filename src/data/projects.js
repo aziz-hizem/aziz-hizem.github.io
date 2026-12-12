@@ -69,6 +69,21 @@ export const featured = [
     links: [{ label: 'Repository', href: gh('spotify-chatbot') }],
   },
   {
+    id: 'nightshift',
+    title: 'Nightshift — Batch Job Monitoring',
+    area: 'Observability · DevOps',
+    field: 'Monitoring',
+    short: 'Nightshift',
+    image: '/projects/nightshift.webp',
+    tagline: 'Watches a simulated nightly billing job and alerts the team when it hasn’t run.',
+    highlights: [
+      'A [[Prometheus]] alert fires when no run has succeeded for 3 minutes, whether the job stopped or keeps failing',
+      'Dashboard and alert rules kept in git, stack deployed and checked with [[Ansible]]',
+    ],
+    stack: ['Python', 'Prometheus', 'PromQL', 'Grafana', 'Docker Compose', 'Ansible'],
+    links: [{ label: 'Repository', href: gh('nightshift') }],
+  },
+  {
     id: 'spiderbot-rust-detection',
     title: 'SpiderBot — Rust Detection',
     area: 'Computer Vision · Robotics',
@@ -177,6 +192,6 @@ export const projectMap = [
     group: 'Artificial Intelligence & ML',
     lines: [[['F1 Chatbot', 'f1-chatbot'], ['Flappy Fish ML', 'flappy-fish-neat-ai']], [['Spotify Chatbot', 'spotify-chatbot']]],
   },
-  { group: 'DevOps & Cloud', lines: [[['Azure Pipeline', 'azure-devops-cicd-pipeline']], [['Shakedown', 'now']]] },
+  { group: 'DevOps & Cloud', lines: [[['Azure Pipeline', 'azure-devops-cicd-pipeline'], ['Nightshift', 'nightshift']], [['Shakedown', 'now']]] },
   { group: 'Computing & Automation', lines: [[['SpiderBot', 'spiderbot-rust-detection']], [['Pill Classifier', 'pill-blister-classifier']]] },
 ]

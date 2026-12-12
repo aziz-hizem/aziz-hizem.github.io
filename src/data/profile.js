@@ -27,7 +27,7 @@ export const skills = [
   },
   {
     group: 'DevOps & CI/CD',
-    items: ['Azure DevOps (Repos, Pipelines, Boards)', 'GitLab CI/CD', 'Infrastructure as code', 'SonarQube', 'Git'],
+    items: ['Azure DevOps (Repos, Pipelines, Boards)', 'GitLab CI/CD', 'Infrastructure as code', 'Ansible', 'Monitoring (Prometheus, Grafana)', 'SonarQube', 'Git'],
   },
   {
     group: 'AI & Machine Learning',
